@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f5f3ed" />
+    <title data-i18n="contact.page-title">Contact sales | FleetSafe</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <link rel="stylesheet" href="./assets/css/legal.css" />
+    <link rel="stylesheet" href="./assets/css/contact.css" />
+  </head>
+  <body>
+    <header class="legal-header">
+      <a class="legal-back" href="./index.html" data-i18n="legal.back"
+        >Back to FleetSafe</a
+      >
+      <div
+        class="language-switch"
+        role="group"
+        aria-label="Language"
+        data-i18n-aria-label="legal.language"
+      >
+        <button
+          type="button"
+          data-language="es-419"
+          lang="es-419"
+          aria-label="Español"
+          aria-pressed="false"
+        >
+          ES
+        </button>
+        <button
+          type="button"
+          data-language="en-US"
+          lang="en-US"
+          aria-label="English"
+          aria-pressed="true"
+        >
+          EN
+        </button>
+      </div>
+    </header>
+    <main class="legal" id="main">
+      <h1 id="contact-title" data-i18n="contact.title">Contact sales</h1>
+      <p class="contact-intro" data-i18n="contact.intro">
+        Tell us about your fleet so we can prepare a proposal. All fields are
+        required.
+      </p>
+      <form id="contact-form" aria-labelledby="contact-title" novalidate>
+        <div class="field">
+          <label for="contact-name" data-i18n="contact.name">Name</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="contact-name-error" />
+          <p class="field-error" id="contact-name-error" data-error-key="contact.error.name" hidden></p>
+        </div>
+        <div class="field">
+          <label for="contact-company" data-i18n="contact.company">Company</label>
+          <input id="contact-company" name="company" type="text" autocomplete="organization" maxlength="120" required aria-describedby="contact-company-error" />
+          <p class="field-error" id="contact-company-error" data-error-key="contact.error.company" hidden></p>
+        </div>
+        <div class="field">
+          <label for="contact-email" data-i18n="contact.email">Email</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="contact-email-error" />
+          <p class="field-error" id="contact-email-error" data-error-key="contact.error.email" hidden></p>
+        </div>
+        <div class="field">
+          <label for="contact-fleet-size" data-i18n="contact.fleet-size">Fleet size (number of vehicles)</label>
+          <input id="contact-fleet-size" name="fleetSize" type="number" inputmode="numeric" min="1" step="1" required aria-describedby="contact-fleet-size-error" />
+          <p class="field-error" id="contact-fleet-size-error" data-error-key="contact.error.fleet-size" hidden></p>
+        </div>
+        <div class="field">
+          <label for="contact-message" data-i18n="contact.message">Message</label>
+          <textarea id="contact-message" name="message" rows="5" maxlength="2000" required aria-describedby="contact-message-error"></textarea>
+          <p class="field-error" id="contact-message-error" data-error-key="contact.error.message" hidden></p>
+        </div>
+        <div class="trap" aria-hidden="true">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+        </div>
+        <p class="contact-note">
+          <span data-i18n="contact.privacy-note"
+            >We use this information only to answer your request.</span
+          >
+          <a href="./privacy.html" data-i18n="legal.privacy">Privacy Policy</a>
+        </p>
+        <button class="contact-submit" type="submit" data-i18n="contact.submit">
+          Send request
+        </button>
+        <p id="contact-status" class="contact-status" role="status"></p>
+        <noscript><p>JavaScript is required to send this form.</p></noscript>
+      </form>
+    </main>
+    <footer class="legal-footer">
+      <nav aria-label="Legal pages" data-i18n-aria-label="legal.navigation">
+        <a href="./terms.html" data-i18n="legal.terms">Terms of Use</a>
+        &middot;
+        <a href="./privacy.html" data-i18n="legal.privacy">Privacy Policy</a>
+      </nav>
+    </footer>
+    <script src="./assets/i18n/en-US.js"></script>
+    <script src="./assets/i18n/es-419.js"></script>
+    <script src="./assets/js/legal.js"></script>
+    <script src="./assets/js/contact.js"></script>
+  </body>
+</html>

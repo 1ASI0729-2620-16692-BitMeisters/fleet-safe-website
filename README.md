@@ -18,16 +18,19 @@ Course: 1ASI0729 Desarrollo de Aplicaciones Open Source · Universidad Peruana d
 index.html          home page
 terms.html          terms of use, linked from the footer
 privacy.html        privacy policy, linked from the footer
+contact.html        sales contact form, linked from the header, the footer and the Enterprise plan
 assets/
   css/
     styles.css      design tokens, layout, components and sections of the home page
-    legal.css       terms of use and privacy policy pages
+    legal.css       terms of use, privacy policy and contact pages
+    contact.css     sales contact form
   i18n/
     en-US.js        English dictionary
     es-419.js       Spanish dictionary
   js/
     main.js         language, navigation, sample inspection, videos and links to the platform
-    legal.js        language of the terms of use and privacy policy pages
+    legal.js        language of the terms of use, privacy policy and contact pages
+    contact.js      validation and sending of the sales contact form
   images/
     favicon.svg     site icon
     photos/         photos of the home page
@@ -48,11 +51,13 @@ The constants at the top of `assets/js/main.js` set the links of the page:
 
 | Constant | Purpose |
 |---|---|
-| `PLATFORM_URL` | URL of the web application. Every button of the page opens its sign-in screen, `iam/sign-in` |
+| `PLATFORM_URL` | URL of the web application. The platform buttons of the page open its sign-in screen, `iam/sign-in` |
 | `PRODUCT_VIDEO` | unlisted YouTube link of the About the Product video |
 | `TEAM_VIDEO` | unlisted YouTube link of the About the Team video |
 
 While a video link is empty, its section shows a placeholder. Each video needs embedding to be allowed in YouTube Studio.
+
+`CONTACT_ENDPOINT`, at the top of `assets/js/contact.js`, is the URL that receives the sales requests, such as a Formspree form endpoint. While it is empty the form does not send anything.
 
 ## Translations
 
