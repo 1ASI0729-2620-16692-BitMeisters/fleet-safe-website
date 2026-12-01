@@ -2,6 +2,8 @@
 const PLATFORM_URL =
     "https://1asi0729-2620-16692-bitmeisters.github.io/fleet-safe-web-application/";
 const SIGN_IN_URL = new URL("iam/sign-in", PLATFORM_URL).href;
+/* The Free and Premium buttons sign in and then open the plans screen of the application. */
+const PLANS_URL = `${SIGN_IN_URL}?returnUrl=${encodeURIComponent("/subscriptions/plans")}`;
 /* Paste the unlisted YouTube link (youtu.be/..., watch?v=...) or the 11-character id of each video. */
 const PRODUCT_VIDEO = "https://youtu.be/b9TY4c08-bY";
 const TEAM_VIDEO = "https://youtu.be/6WYXFLFqIlY";
@@ -200,12 +202,16 @@ function setLanguage(next, announce = false) {
   updateMenuLabel();
   updateCount();
   renderInspection();
-  if (PLATFORM_URL && /^https:\/\//.test(PLATFORM_URL))
+  if (PLATFORM_URL && /^https:\/\//.test(PLATFORM_URL)) {
     document.querySelectorAll("[data-app-link]").forEach((link) => {
       link.href = SIGN_IN_URL;
       if (!link.hasAttribute("data-keep-label"))
         link.firstChild.textContent = t("app.go-to-platform") + " ";
     });
+    document.querySelectorAll("[data-plans-link]").forEach((link) => {
+      link.href = PLANS_URL;
+    });
+  }
   try {
     localStorage.setItem("fleetsafe-language", language);
   } catch (_) {}
