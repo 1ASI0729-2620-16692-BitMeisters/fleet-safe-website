@@ -41,6 +41,18 @@ assets/
 
 Hero, the problem, the platform (with the About the Product video), how it works, roles, subscription plans, the team (with the About the Team video), frequently asked questions and the final call to action.
 
+## Subscription plans
+
+Plans are priced in Peruvian soles (PEN), per active vehicle and per month, as the Subscriptions API of `fleet-safe-web-services` defines them:
+
+| Plan | Price | Vehicles | Button |
+|---|---|---|---|
+| Free | S/ 0 | up to 5 | opens the plans screen of the web application |
+| Premium | S/ 15 per vehicle/month | up to 50 | opens the plans screen of the web application |
+| Enterprise | agreed with sales | more than 50 | opens the sales contact form |
+
+If the prices change in the backend, change the `plans.*.price` and `plans.*.fleet` texts in both dictionaries too.
+
 ## Running locally
 
 There is nothing to build. Open `index.html`, or serve the folder with any static server, such as the Live Server extension of Visual Studio Code or `python -m http.server`. The YouTube videos may not play when the file is opened directly, so use a server to see them.
@@ -51,7 +63,7 @@ The constants at the top of `assets/js/main.js` set the links of the page:
 
 | Constant | Purpose |
 |---|---|
-| `PLATFORM_URL` | URL of the web application. The platform buttons of the page open its sign-in screen, `iam/sign-in` |
+| `PLATFORM_URL` | URL of the web application. The platform buttons of the page open its sign-in screen, `iam/sign-in`; the Free and Premium buttons open it with `returnUrl=/subscriptions/plans`, so the administrator lands on the plans screen after signing in |
 | `PRODUCT_VIDEO` | unlisted YouTube link of the About the Product video |
 | `TEAM_VIDEO` | unlisted YouTube link of the About the Team video |
 
