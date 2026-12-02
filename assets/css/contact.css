@@ -1,0 +1,77 @@
+/* Sales contact page. Base layout and colors come from legal.css. */
+.contact-intro {
+  color: var(--muted);
+}
+.legal .contact-intro {
+  margin: 0 0 28px;
+}
+.field {
+  margin-bottom: 18px;
+}
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+.field input,
+.field textarea {
+  width: 100%;
+  border: 1px solid #7b867f;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+  padding: 12px;
+  font: inherit;
+}
+.field textarea {
+  resize: vertical;
+}
+.field [aria-invalid="true"] {
+  border: 2px solid #a32017;
+}
+.legal .field-error {
+  margin-top: 6px;
+  color: #a32017;
+  font-size: 0.9rem;
+}
+.legal .contact-note {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.contact-note a {
+  color: var(--ink);
+}
+.contact-submit {
+  border: 0;
+  border-radius: 4px;
+  background: #c43d17;
+  color: #fff;
+  padding: 14px 24px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.contact-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
+}
+.legal .contact-status {
+  margin-top: 16px;
+  font-weight: 700;
+}
+.contact-status[data-type="success"] {
+  color: #246143;
+}
+.contact-status[data-type="error"] {
+  color: #a32017;
+}
+.trap {
+  position: absolute;
+  left: -9999px;
+}

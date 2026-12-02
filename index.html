@@ -53,7 +53,7 @@
       ><a href="#how-it-works" data-i18n="navigation.how-it-works"
     >How it works</a
     ><a href="#plans" data-i18n="navigation.plans">Plans</a
-    ><a href="#team" data-i18n="navigation.our-team">Our team</a>
+    ><a href="#team" data-i18n="navigation.our-team">Our team</a><a href="./contact.html" data-i18n="navigation.contact-us">Contact us</a>
     </nav>
     <div class="nav-actions">
       <div
@@ -1035,11 +1035,16 @@
         <article class="plan">
           <span class="plan-tag" data-i18n="plans.essential">Essential</span>
           <h3 data-i18n="plans.free">Free</h3>
-          <p class="plan-price" data-i18n="plans.free-of-charge">
-            Free of charge
+          <p class="plan-price">
+            <span data-i18n="plans.free.price">S/ 0</span>
+            <small data-i18n="plans.free.price-detail">free of charge</small>
           </p>
           <p class="plan-description" data-i18n="plans.free.description">
             Start with the essential FleetSafe features.
+          </p>
+          <p class="plan-fleet">
+            <span data-i18n="plans.fleet-size">Fleet size</span>
+            <strong data-i18n="plans.free.fleet">Up to 5 vehicles</strong>
           </p>
           <ul class="plan-features">
             <li data-i18n="plans.free.feature-1">
@@ -1052,7 +1057,7 @@
               Operational status of each vehicle
             </li>
           </ul>
-          <a class="btn outline" data-app-link="" data-keep-label="" href="#demo"
+          <a class="btn outline" data-plans-link="" href="#demo"
           ><span class="i18n" data-i18n="plans.free.action"
           >Get started</span
           ></a
@@ -1064,9 +1069,16 @@
               >
           <span class="plan-tag" data-i18n="plans.advanced">Advanced</span>
           <h3 data-i18n="plans.premium">Premium</h3>
-          <p class="plan-price" data-i18n="plans.coming-soon">Coming soon</p>
+          <p class="plan-price">
+            <span data-i18n="plans.premium.price">S/ 15</span>
+            <small data-i18n="plans.per-vehicle-month">per vehicle/month</small>
+          </p>
           <p class="plan-description" data-i18n="plans.premium.description">
             Advanced tools for growing fleets.
+          </p>
+          <p class="plan-fleet">
+            <span data-i18n="plans.fleet-size">Fleet size</span>
+            <strong data-i18n="plans.premium.fleet">Up to 50 vehicles</strong>
           </p>
           <ul class="plan-features">
             <li data-i18n="plans.premium.feature-1">
@@ -1079,7 +1091,7 @@
               Vehicle document control
             </li>
           </ul>
-          <a class="btn" data-app-link="" data-keep-label="" href="#demo"
+          <a class="btn" data-plans-link="" href="#demo"
           ><span class="i18n" data-i18n="plans.premium.action"
           >Discover Premium</span
           ></a
@@ -1092,6 +1104,10 @@
           <p class="plan-description" data-i18n="plans.enterprise.description">
             A complete solution for large freight organizations.
           </p>
+          <p class="plan-fleet">
+            <span data-i18n="plans.fleet-size">Fleet size</span>
+            <strong data-i18n="plans.enterprise.fleet">More than 50 vehicles</strong>
+          </p>
           <ul class="plan-features">
             <li data-i18n="plans.enterprise.feature-1">
               Full access to the platform
@@ -1101,7 +1117,7 @@
             </li>
             <li data-i18n="plans.enterprise.feature-3">Guided onboarding</li>
           </ul>
-          <a class="btn outline" data-app-link="" data-keep-label="" href="#demo"
+          <a class="btn outline" href="./contact.html"
           ><span class="i18n" data-i18n="plans.enterprise.action"
           >Contact sales</span
           ></a
@@ -1109,7 +1125,7 @@
         </article>
       </div>
       <p class="plans-note" data-i18n="plans.note">
-        Plan features and prices are subject to confirmation.
+        Prices in Peruvian soles (PEN), per active vehicle and per month.
       </p>
     </div>
   </section>
@@ -1327,6 +1343,7 @@
       >How it works</a
       ><a href="#plans" data-i18n="navigation.plans">Plans</a
       ><a href="#team">BitMeisters</a
+      ><a href="./contact.html" data-i18n="navigation.contact-us">Contact us</a
       ><a href="./terms.html" data-i18n="legal.terms">Terms of Use</a
       ><a href="./privacy.html" data-i18n="legal.privacy"
       >Privacy Policy</a
